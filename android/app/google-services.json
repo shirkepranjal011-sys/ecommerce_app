@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757864763660",
+    "project_id": "ecommerse-6965c",
+    "storage_bucket": "ecommerse-6965c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757864763660:android:f8084fa6dcbec300977929",
+        "android_client_info": {
+          "package_name": "com.example.ecommerse_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABSbEGIB3V5VwB8lj8ghixWbwmgC8jdFU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
